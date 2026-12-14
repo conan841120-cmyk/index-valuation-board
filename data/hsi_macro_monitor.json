@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "monitoring_start_month": "2026-07",
-  "evaluated_date": "2026-12-13",
+  "evaluated_date": "2026-12-14",
   "policy": {
     "timezone": "Asia/Shanghai",
     "check_time": "18:30",
@@ -47,26 +47,28 @@
       "dataset": "retail",
       "label": "社零同比",
       "window": "14—20日",
-      "target_observation": "2026-10",
+      "target_observation": "2026-11",
       "current_round": {
-        "release_month": "2026-11",
-        "observation_period": "2026-10",
-        "window_start": "2026-11-14",
-        "window_end": "2026-11-20",
-        "next_window_start": "2026-12-14",
-        "status": "acquired"
-      },
-      "next_round": {
         "release_month": "2026-12",
         "observation_period": "2026-11",
         "window_start": "2026-12-14",
         "window_end": "2026-12-20",
-        "next_window_start": "2027-01-14"
+        "next_window_start": "2027-01-14",
+        "status": "awaiting"
+      },
+      "next_round": {
+        "release_month": "2027-01",
+        "observation_period": "2026-12",
+        "window_start": "2027-01-14",
+        "window_end": "2027-01-20",
+        "next_window_start": "2027-03-14"
       },
       "backlog_rounds": [],
-      "phase": "idle",
-      "missing_periods": [],
-      "last_checked_at": "2026-11-20T03:07:48+08:00",
+      "phase": "window",
+      "missing_periods": [
+        "2026-11"
+      ],
+      "last_checked_at": "2026-12-14T10:09:36+08:00",
       "last_probe_error": null
     },
     {
@@ -92,7 +94,7 @@
       "backlog_rounds": [],
       "phase": "window",
       "missing_periods": [],
-      "last_checked_at": "2026-12-13T10:14:22+08:00",
+      "last_checked_at": "2026-12-14T10:09:38+08:00",
       "last_probe_error": null
     },
     {
@@ -120,7 +122,7 @@
       "missing_periods": [
         "2026-11"
       ],
-      "last_checked_at": "2026-12-13T10:14:25+08:00",
+      "last_checked_at": "2026-12-14T10:09:39+08:00",
       "last_probe_error": null
     },
     {
@@ -177,11 +179,12 @@
     }
   ],
   "due_sources": [
+    "retail",
     "ppi",
     "social_financing"
   ],
   "alerts": [],
   "new_alerts": [],
   "refreshed_sources": [],
-  "last_run_at": "2026-12-13T10:14:28+08:00"
+  "last_run_at": "2026-12-14T10:09:42+08:00"
 }
