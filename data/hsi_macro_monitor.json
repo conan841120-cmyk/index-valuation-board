@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "monitoring_start_month": "2026-07",
-  "evaluated_date": "2026-12-14",
+  "evaluated_date": "2026-12-15",
   "policy": {
     "timezone": "Asia/Shanghai",
     "check_time": "18:30",
@@ -68,7 +68,7 @@
       "missing_periods": [
         "2026-11"
       ],
-      "last_checked_at": "2026-12-14T10:09:36+08:00",
+      "last_checked_at": "2026-12-15T15:54:18+08:00",
       "last_probe_error": null
     },
     {
@@ -92,7 +92,7 @@
         "next_window_start": "2027-02-08"
       },
       "backlog_rounds": [],
-      "phase": "window",
+      "phase": "idle",
       "missing_periods": [],
       "last_checked_at": "2026-12-14T10:09:38+08:00",
       "last_probe_error": null
@@ -108,7 +108,7 @@
         "window_start": "2026-12-08",
         "window_end": "2026-12-16",
         "next_window_start": "2027-01-08",
-        "status": "awaiting"
+        "status": "acquired"
       },
       "next_round": {
         "release_month": "2027-01",
@@ -119,10 +119,8 @@
       },
       "backlog_rounds": [],
       "phase": "window",
-      "missing_periods": [
-        "2026-11"
-      ],
-      "last_checked_at": "2026-12-14T10:09:39+08:00",
+      "missing_periods": [],
+      "last_checked_at": "2026-12-15T15:54:20+08:00",
       "last_probe_error": null
     },
     {
@@ -180,11 +178,12 @@
   ],
   "due_sources": [
     "retail",
-    "ppi",
     "social_financing"
   ],
   "alerts": [],
   "new_alerts": [],
-  "refreshed_sources": [],
-  "last_run_at": "2026-12-14T10:09:42+08:00"
+  "refreshed_sources": [
+    "social_financing"
+  ],
+  "last_run_at": "2026-12-15T15:55:15+08:00"
 }
