@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "monitoring_start_month": "2026-07",
-  "evaluated_date": "2026-12-15",
+  "evaluated_date": "2026-12-16",
   "policy": {
     "timezone": "Asia/Shanghai",
     "check_time": "18:30",
@@ -68,7 +68,7 @@
       "missing_periods": [
         "2026-11"
       ],
-      "last_checked_at": "2026-12-15T15:54:18+08:00",
+      "last_checked_at": "2026-12-16T12:50:46+08:00",
       "last_probe_error": null
     },
     {
@@ -120,7 +120,7 @@
       "backlog_rounds": [],
       "phase": "window",
       "missing_periods": [],
-      "last_checked_at": "2026-12-15T15:54:20+08:00",
+      "last_checked_at": "2026-12-16T12:50:49+08:00",
       "last_probe_error": null
     },
     {
@@ -182,8 +182,6 @@
   ],
   "alerts": [],
   "new_alerts": [],
-  "refreshed_sources": [
-    "social_financing"
-  ],
-  "last_run_at": "2026-12-15T15:55:15+08:00"
+  "refreshed_sources": [],
+  "last_run_at": "2026-12-16T12:50:54+08:00"
 }
