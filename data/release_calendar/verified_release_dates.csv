@@ -255,8 +255,8 @@ ppi,2022-02,2022-03-09,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901399
 social_financing,2022-02,2022-03-11,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/e359ed6ec45848809e2539ed0da5d6a3/index.html,11,20,False
 retail,2022-02,2022-03-15,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901406.html,15,16,True
 hk_m2,2022-02,2022-03-31,https://www.hkma.gov.hk/eng/news-and-media/press-releases/2022/03/20220331-6/,31,0,False
-social_financing,2022-03,2022-04-11,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/0d562ce73b4c4918a09402ded21f6987/index.html,11,19,False
 ppi,2022-03,2022-04-11,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901422.html,11,19,False
+social_financing,2022-03,2022-04-11,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/0d562ce73b4c4918a09402ded21f6987/index.html,11,19,False
 gdp,2022-Q1,2022-04-19,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901436.html,19,11,False
 hk_m2,2022-03,2022-04-29,https://www.hkma.gov.hk/eng/news-and-media/press-releases/2022/04/20220429-7/,29,1,False
 ppi,2022-04,2022-05-11,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901457.html,11,20,False
@@ -276,8 +276,8 @@ ppi,2022-07,2022-08-10,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901543
 social_financing,2022-07,2022-08-12,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/8ef2eb7c3d954ed49c5c2e1b28153797/index.html,12,19,False
 retail,2022-07,2022-08-15,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901552.html,15,16,False
 hk_m2,2022-07,2022-08-31,https://www.hkma.gov.hk/eng/news-and-media/press-releases/2022/08/20220831-7/,31,0,False
-ppi,2022-08,2022-09-09,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901571.html,9,21,False
 social_financing,2022-08,2022-09-09,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/369a0dca8c9b40a3a0dffcd8b98fdb17/index.html,9,21,False
+ppi,2022-08,2022-09-09,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901571.html,9,21,False
 retail,2022-08,2022-09-16,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901583.html,16,14,False
 hk_m2,2022-08,2022-09-30,https://www.hkma.gov.hk/eng/news-and-media/press-releases/2022/09/20220930-6/,30,0,False
 social_financing,2022-09,2022-10-11,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/fe7254937c4c48a587b0a6e3c1d6dba5/index.html,11,20,False
@@ -297,8 +297,8 @@ social_financing,2022-12,2023-01-10,https://www.pbc.gov.cn/diaochatongjisi/11621
 ppi,2022-12,2023-01-12,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901704.html,12,19,False
 gdp,2022-Q4,2023-01-18,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901718.html,18,13,False
 hk_m2,2022-12,2023-01-31,https://www.hkma.gov.hk/eng/news-and-media/press-releases/2023/01/20230131-10/,31,0,False
-ppi,2023-01,2023-02-10,https://www.stats.gov.cn/sj/zxfb/202302/t20230220_1913662.html,10,18,False
 social_financing,2023-01,2023-02-10,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/08913263a9fc4b398ca36a34d3356ed7/index.html,10,18,False
+ppi,2023-01,2023-02-10,https://www.stats.gov.cn/sj/zxfb/202302/t20230220_1913662.html,10,18,False
 hk_m2,2023-01,2023-02-28,https://www.hkma.gov.hk/eng/news-and-media/press-releases/2023/02/20230228-7/,28,0,False
 ppi,2023-02,2023-03-09,https://www.stats.gov.cn/sj/zxfb/202303/t20230309_1936953.html,9,22,False
 social_financing,2023-02,2023-03-10,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/10efa07960ae4dc687872f7a52489a7c/index.html,10,21,False
@@ -432,8 +432,8 @@ ppi,2025-08,2025-09-10,https://www.stats.gov.cn/sj/zxfb/202509/t20250910_1961108
 social_financing,2025-08,2025-09-12,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/523c260b344c4f1390664430295064a9/index.html,12,18,False
 retail,2025-08,2025-09-15,https://www.stats.gov.cn/sj/zxfb/202509/t20250915_1961177.html,15,15,False
 hk_m2,2025-08,2025-09-30,https://www.hkma.gov.hk/eng/news-and-media/press-releases/2025/09/20250930-6/,30,0,False
-ppi,2025-09,2025-10-15,https://www.stats.gov.cn/sj/zxfb/202510/t20251015_1961520.html,15,16,False
 social_financing,2025-09,2025-10-15,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/dded7449c74144a19171f582bec9ed36/index.html,15,16,False
+ppi,2025-09,2025-10-15,https://www.stats.gov.cn/sj/zxfb/202510/t20251015_1961520.html,15,16,False
 retail,2025-09,2025-10-20,https://www.stats.gov.cn/sj/zxfb/202510/t20251020_1961606.html,20,11,False
 gdp,2025-Q3,2025-10-21,https://www.stats.gov.cn/sj/zxfb/202510/t20251021_1961646.html,21,10,False
 hk_m2,2025-09,2025-10-31,https://www.hkma.gov.hk/eng/news-and-media/press-releases/2025/10/20251031-8/,31,0,False
@@ -494,3 +494,4 @@ retail,2026-10,2026-11-16,https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965
 hk_m2,2026-10,2026-11-30,https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261130-6/,30,0,False
 ppi,2026-11,2026-12-09,https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html,9,22,False
 social_financing,2026-11,2026-12-14,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026121417022052141/index.html,14,17,False
+retail,2026-11,2026-12-15,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html,15,16,False

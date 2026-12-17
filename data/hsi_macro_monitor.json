@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "monitoring_start_month": "2026-07",
-  "evaluated_date": "2026-12-17",
+  "evaluated_date": "2026-12-18",
   "policy": {
     "timezone": "Asia/Shanghai",
     "check_time": "18:30",
@@ -54,7 +54,7 @@
         "window_start": "2026-12-14",
         "window_end": "2026-12-20",
         "next_window_start": "2027-01-14",
-        "status": "awaiting"
+        "status": "acquired"
       },
       "next_round": {
         "release_month": "2027-01",
@@ -65,10 +65,8 @@
       },
       "backlog_rounds": [],
       "phase": "window",
-      "missing_periods": [
-        "2026-11"
-      ],
-      "last_checked_at": "2026-12-17T04:00:31+08:00",
+      "missing_periods": [],
+      "last_checked_at": "2026-12-18T00:51:17+08:00",
       "last_probe_error": null
     },
     {
@@ -181,6 +179,8 @@
   ],
   "alerts": [],
   "new_alerts": [],
-  "refreshed_sources": [],
-  "last_run_at": "2026-12-17T04:00:34+08:00"
+  "refreshed_sources": [
+    "retail"
+  ],
+  "last_run_at": "2026-12-18T00:51:55+08:00"
 }
