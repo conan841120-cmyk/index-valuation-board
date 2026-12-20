@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "monitoring_start_month": "2026-07",
-  "evaluated_date": "2026-12-19",
+  "evaluated_date": "2026-12-20",
   "policy": {
     "timezone": "Asia/Shanghai",
     "check_time": "18:30",
@@ -66,7 +66,7 @@
       "backlog_rounds": [],
       "phase": "window",
       "missing_periods": [],
-      "last_checked_at": "2026-12-19T23:34:42+08:00",
+      "last_checked_at": "2026-12-20T23:47:31+08:00",
       "last_probe_error": null
     },
     {
@@ -180,5 +180,5 @@
   "alerts": [],
   "new_alerts": [],
   "refreshed_sources": [],
-  "last_run_at": "2026-12-19T23:34:46+08:00"
+  "last_run_at": "2026-12-20T23:47:34+08:00"
 }
